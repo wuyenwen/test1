@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+env/
+
+# Environment / Secrets
+.env
+.env.local
+
+# Operating System files
+.DS_Store
+Thumbs.db
